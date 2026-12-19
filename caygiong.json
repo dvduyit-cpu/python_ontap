@@ -1,0 +1,18 @@
+
+[
+    {
+        "ma": "C01",
+        "ten": "Cây xoài",
+        "so_luong": 120
+    },
+    {
+        "ma": "C02",
+        "ten": "Cây ổi",
+        "so_luong": 80
+    },
+    {
+        "ma": "C03",
+        "ten": "Cây mít",
+        "so_luong": 50
+    }
+]
